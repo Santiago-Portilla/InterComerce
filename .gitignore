@@ -1,0 +1,67 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Local configuration
+local.properties
+.env
+*.env
+!.env.example
+
+# Android Studio / IntelliJ
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetSelector.xml
+.idea/shelf/
+.idea/dictionaries/
+.idea/httpRequests/
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+app/release/
+app/debug/
+app/build/
+
+# Kotlin
+.kotlin/
+
+# KSP / generated
+**/build/generated/
+**/build/kspCaches/
+
+# OS files
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# Logs
+*.log
+
+# APK / AAB generated artifacts
+*.apk
+*.aab
+*.ap_
+*.idsig
+
+# Keystore / signing files
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Secrets / credentials
+google-services.json
+secrets.properties.idea/
+
+# Android Studio project metadata
+.idea/
+.idea/**

@@ -1,0 +1,3 @@
+# Ejemplo. No reemplaza tu local.properties real de Android Studio.
+# Mantén local.properties fuera de Git porque incluye sdk.dir y puede incluir variables locales.
+DUMMY_JSON_BASE_URL=https://dummyjson.com/
